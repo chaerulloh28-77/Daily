@@ -1,0 +1,6 @@
+{
+  "name": "Daily Progress Relokasi FO",
+  "description": "Aplikasi mobile pelaporan daily progress pekerjaan relokasi kabel fiber optik, boring rojok, instalasi handhole, dan penarikan kabel.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
